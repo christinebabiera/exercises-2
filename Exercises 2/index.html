@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Helping Hands | Charity Website</title>
+  <link rel="stylesheet" href="css/exercise.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="logo" href="#home">🤝 Helping Hands</a>
+      <button id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu">
+        <li><a href="#help">What we do</a></li>
+        <li><a href="#causes">Causes</a></li>
+        <li><a href="#story">Our story</a></li>
+        <li><a href="#donate">Donate</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Small acts, real change</h1>
+        <p>Join us in bringing food, learning and care to families who need it.</p>
+        <a class="btn" href="#donate">Donate now</a>
+      </div>
+    </section>
+
+    <!-- What we do -->
+    <section id="help" class="panel">
+      <h2>What we do</h2>
+      <div class="grid">
+        <div><h3><span aria-hidden="true">🍲</span> Food</h3><p>Healthy meals for children.</p></div>
+        <div><h3><span aria-hidden="true">📚</span> Education</h3><p>Books and school supplies.</p></div>
+        <div><h3><span aria-hidden="true">🩺</span> Medical</h3><p>Basic check-ups and medicine.</p></div>
+      </div>
+    </section>
+
+    <!-- Featured causes -->
+    <section id="causes" class="section">
+      <h2>Featured causes</h2>
+      <div class="grid">
+        <article class="card">
+          <img class = "photo" src="images/school.jpg" alt="School Supplies">
+          <h3>School kits</h3>
+          <p>Help a child start the school year ready.</p>
+        </article>
+        <article class="card">
+          <img class="photo" src="images/water.jpg" alt="Clean Water">
+          <h3>Clean water</h3>
+          <p>Bring safe water closer to homes.</p>
+        </article>
+        <article class="card">
+          <img class = "photo" src="images/meals.jpg" alt="Community Meals">
+          <h3>Community meals</h3>
+          <p>Share warm food every weekend.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Our story -->
+    <section id="story" class="section story">
+      <img class = "photo" src="images/story.jpg" alt="Helping a Family">
+      <div>
+        <h2>How you’re changing lives</h2>
+        <p>Every gift of time or money helps a family. A meal, a notebook or a check-up can make a hard week easier.</p>
+      </div>
+    </section>
+
+    <!-- Donation form (demo only) -->
+    <section id="donate" class="section donate">
+      <h2>Make a donation</h2>
+      <p>This is a school project. No real money is collected.</p>
+      <form id="donateForm">
+        <label for="cause">Choose a cause</label>
+        <select id="cause">
+          <option>School kits</option>
+          <option>Clean water</option>
+          <option>Community meals</option>
+        </select>
+        <label for="amount">Amount in pesos</label>
+        <input id="amount" type="number" min="20" step="1" placeholder="Minimum 20" required>
+        <button class="btn" type="submit">Donate</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Helping Hands</p>
+    <a href="#home">Back to top</a>
+  </footer>
+
+  <script src="js/exercise.js"></script>
+</body>
+</html>
